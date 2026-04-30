@@ -1,0 +1,10 @@
+Step 1 : activate venv
+venv\Scripts\activate
+
+step 2: open Notebook
+> cd Research
+> jupyter notebook
+
+step 3: run app
+cd Deployment
+streamlit run app.py                                                                                 
